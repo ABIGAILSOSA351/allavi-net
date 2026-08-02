@@ -1,0 +1,631 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ALLAVI.NET ✦ Internet Palace</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ========================================== -->
+<!-- MAIN WEBSITE WRAPPER -->
+<!-- ========================================== -->
+
+
+<div class="site">
+
+
+<!-- ========================================== -->
+<!-- HEADER -->
+<!-- ========================================== -->
+
+
+<header class="header">
+
+
+<h1>
+★ ALLAVI.NET ★
+</h1>
+
+
+<p class="subtitle">
+welcome to my little corner of the internet
+</p>
+
+
+
+<div class="status-bar">
+
+
+<span>
+Last Updated: July 2026
+</span>
+
+
+<span>
+Visitor #000001
+</span>
+
+
+<span>
+Currently Listening:
+Pulp
+</span>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+<!-- ========================================== -->
+<!-- MARQUEE -->
+<!-- ========================================== -->
+
+
+<div class="marquee">
+
+
+<marquee>
+
+★ WELCOME TO ALLAVI.NET ★
+★ PULP • CASSETTES • RECORDS • KITTENS ★
+★ PLEASE ENJOY YOUR STAY ★
+
+</marquee>
+
+
+</div>
+
+
+
+
+
+
+<!-- ========================================== -->
+<!-- SEARCH BAR -->
+<!-- ========================================== -->
+
+
+<section class="search-box">
+
+
+<h2>
+SEARCH
+</h2>
+
+
+<input 
+type="text"
+placeholder="search the internet..."
+>
+
+
+<button>
+SEARCH
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- ========================================== -->
+<!-- MAIN DESKTOP AREA -->
+<!-- ========================================== -->
+
+
+<div class="desktop">
+
+
+
+
+
+
+<!-- ========================================== -->
+<!-- LEFT SIDE -->
+<!-- ========================================== -->
+
+
+<div class="left-column">
+
+
+
+<div class="window">
+
+
+<h2>
+Navigation
+</h2>
+
+
+
+<a href="#">
+HOME
+</a>
+
+
+<a href="#">
+ABOUT
+</a>
+
+
+<a href="#">
+MUSIC
+</a>
+
+
+<a href="#">
+COLLECTIONS
+</a>
+
+
+<a href="#">
+GUESTBOOK
+</a>
+
+
+
+</div>
+
+
+
+
+
+
+<!-- APPLE AREA -->
+
+
+<div class="window apple-area">
+
+
+<h2>
+🍏 APPLE CLUB
+</h2>
+
+
+<p>
+
+green apple approved
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ========================================== -->
+<!-- CENTER AREA -->
+<!-- ========================================== -->
+
+
+<div class="center-column">
+
+
+
+
+
+
+<!-- TV PLACEHOLDER -->
+
+
+<div class="window tv-area">
+
+
+<h2>
+ALLAVI TV
+</h2>
+
+
+
+<div class="tv-placeholder">
+
+
+TV COMING SOON
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<!-- MUSIC AREA -->
+
+
+<div class="window music-area">
+
+
+<h2>
+MUSIC ROOM
+</h2>
+
+
+
+<p>
+
+📼 Cassette Player
+
+</p>
+
+
+
+<p>
+
+💿 Magnetic Fields CD
+
+</p>
+
+
+<p>
+
+♫ Now Playing
+
+</p>
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- ========================================== -->
+<!-- RIGHT SIDE -->
+<!-- ========================================== -->
+
+
+<div class="right-column">
+
+
+
+
+
+<div class="window">
+
+<h2>
+Updates
+</h2>
+
+
+<p>
+★ New website
+</p>
+
+
+<p>
+★ More pages soon
+</p>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="window">
+
+<h2>
+Random Stuff
+</h2>
+
+
+<p>
+🍒 cherries
+</p>
+
+
+<p>
+🐈 kittens
+</p>
+
+
+<p>
+📼 cassettes
+</p>
+
+
+<p>
+💿 records
+</p>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+<div class="floating">
+
+
+
+
+    
+<!-- CASSETTE PLAYER AREA -->
+
+
+<div class="cassette-object">
+
+
+<img
+src="images/tinycassette.png"
+class="tiny-cassette"
+onclick="playCassette()"
+>
+
+
+<img
+src="images/cassetteplayer.png"
+class="cassette-player"
+>
+
+
+<div class="cassette-status">
+
+CLICK CASSETTE
+
+</div>
+
+<button onclick="stopMusic()">
+
+STOP ■
+
+</button>
+
+<div class="cassette-dancers">
+
+
+<img id="leftDancer">
+
+
+<img id="rightDancer">
+
+
+</div>
+
+
+
+<!-- ========================================== -->
+<!-- MAGNETIC FIELDS CD -->
+<!-- ========================================== -->
+
+<!-- ========================================== -->
+<!-- MAGNETIC FIELDS CD CASE -->
+<!-- ========================================== -->
+
+<div class="cd-object" onclick="openCD()">
+
+    <img
+    src="images/magnetic_case.png"
+    class="cd-case">
+
+    <div class="cd-status">
+
+        CLICK TO OPEN
+
+    </div>
+
+</div>
+
+
+
+
+
+
+
+<!-- ========================================== -->
+<!-- DANCING MUSIC WINDOW -->
+<!-- ========================================== -->
+
+
+<div id="dance-box">
+
+
+<img
+src="images/dancing.gif"
+id="danceGif"
+onclick="nextSong()"
+>
+
+
+<div class="song-title">
+
+THE MAGNETIC FIELDS
+
+</div>
+
+
+<div class="equalizer">
+
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+
+</div>
+
+
+<!-- ========================================== -->
+<!-- DECORATIONS -->
+<!-- ========================================== -->
+
+
+<div class="apple-sticker">
+
+🍏
+
+</div>
+
+
+
+<div class="cherry-sticker">
+
+🍒
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ========================================== -->
+<!-- BUTTON WALL -->
+<!-- ========================================== -->
+
+
+<section class="button-wall">
+
+
+<h2>
+MY BUTTONS
+</h2>
+
+
+<div class="buttons">
+
+
+<button>
+MUSIC
+</button>
+
+
+<button>
+CATS
+</button>
+
+
+<button>
+LINKS
+</button>
+
+
+<button>
+FUN
+</button>
+
+
+<button>
+HTML
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- ========================================== -->
+<!-- FOOTER -->
+<!-- ========================================== -->
+
+
+<footer>
+
+
+<p>
+
+★ Made with too much internet ★
+
+</p>
+
+
+<p>
+
+🍏 🍒 📼 💿 🐈
+
+</p>
+
+
+</footer>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+</html>

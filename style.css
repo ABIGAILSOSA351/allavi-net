@@ -1,0 +1,1575 @@
+/* ========================================== */
+/* ALLAVI.NET V2 */
+/* MAIN STYLE */
+/* ========================================== */
+
+
+
+* {
+
+box-sizing:border-box;
+
+}
+
+
+
+body {
+
+
+margin:0;
+
+
+background-color:#e60026;
+
+
+background-image:
+
+radial-gradient(
+white 20%,
+transparent 21%
+);
+
+
+background-size:45px 45px;
+
+
+font-family:
+
+"Comic Sans MS",
+Arial,
+sans-serif;
+
+
+color:#111;
+
+
+}
+
+
+
+
+
+/* ========================================== */
+/* MAIN WEBSITE */
+/* ========================================== */
+
+
+.site {
+
+
+width:1100px;
+
+
+margin:auto;
+
+
+padding:25px;
+
+
+}
+
+
+
+
+
+
+
+/* ========================================== */
+/* HEADER */
+/* ========================================== */
+
+
+.header {
+
+
+background:white;
+
+
+border:
+
+8px solid #e60026;
+
+
+padding:35px;
+
+
+text-align:center;
+
+
+box-shadow:
+
+10px 10px 0 black;
+
+
+animation:
+
+breathe 5s infinite;
+
+
+
+}
+
+
+
+
+
+.header h1 {
+
+
+margin:0;
+
+
+font-family:
+
+Impact,
+"Arial Black",
+sans-serif;
+
+
+font-size:75px;
+
+
+letter-spacing:5px;
+
+
+color:#e60026;
+
+
+text-shadow:
+
+4px 4px 0 black;
+
+
+}
+
+
+
+.subtitle {
+
+
+font-size:24px;
+
+
+font-weight:bold;
+
+
+color:#111;
+
+
+}
+
+
+
+
+.status-bar {
+
+
+background:#e60026;
+
+
+color:white;
+
+
+border:
+
+4px solid black;
+
+
+padding:12px;
+
+
+display:flex;
+
+
+justify-content:space-around;
+
+
+font-family:
+
+"Courier New";
+
+
+}
+
+
+
+
+
+@keyframes breathe {
+
+
+0%{
+
+transform:scale(1);
+
+}
+
+
+50%{
+
+transform:scale(1.015);
+
+}
+
+
+100%{
+
+transform:scale(1);
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* ========================================== */
+/* MARQUEE */
+/* ========================================== */
+
+
+.marquee {
+
+
+margin-top:25px;
+
+
+background:#8cff00;
+
+
+border:
+
+5px solid black;
+
+
+padding:12px;
+
+
+font-weight:bold;
+
+
+font-size:20px;
+
+
+box-shadow:
+
+8px 8px 0 black;
+
+
+}
+
+
+
+
+
+
+
+
+/* ========================================== */
+/* SEARCH */
+/* ========================================== */
+
+
+.search-box {
+
+
+margin-top:25px;
+
+
+background:white;
+
+
+padding:20px;
+
+
+border:
+
+5px solid black;
+
+
+box-shadow:
+
+8px 8px 0 #00ffff;
+
+
+text-align:center;
+
+
+}
+
+
+
+
+.search-box h2 {
+
+
+margin-top:0;
+
+
+color:#418A0B;
+
+
+}
+
+
+
+.search-box input {
+
+
+width:70%;
+
+
+padding:15px;
+
+
+border:
+
+4px solid black;
+
+
+font-size:18px;
+
+
+}
+
+
+
+
+
+button {
+
+
+background:
+
+linear-gradient(
+white,
+#397D00
+);
+
+
+border:
+
+4px solid black;
+
+
+padding:10px 20px;
+
+
+font-weight:bold;
+
+
+cursor:pointer;
+
+
+}
+
+
+
+
+button:hover {
+
+
+background:#397D00;
+
+
+}
+
+
+
+
+
+
+
+
+/* ========================================== */
+/* DESKTOP LAYOUT */
+/* ========================================== */
+
+
+.desktop {
+
+
+display:grid;
+
+
+grid-template-columns:
+
+250px 1fr 250px;
+
+
+gap:25px;
+
+
+margin-top:30px;
+
+
+}
+
+
+
+
+
+
+
+/* ========================================== */
+/* WINDOWS */
+/* ========================================== */
+
+
+.window {
+
+
+background:white;
+
+
+border:
+
+6px solid black;
+
+
+padding:20px;
+
+
+box-shadow:
+
+10px 10px 0 #418A0B;
+
+
+margin-bottom:25px;
+
+
+}
+
+
+
+.window h2 {
+
+
+background:#418A0B;
+
+
+border:
+
+3px solid black;
+
+
+padding:8px;
+
+
+text-align:center;
+
+
+margin-top:0;
+
+
+font-family:
+
+Impact;
+
+
+letter-spacing:2px;
+
+
+}
+
+
+
+
+
+.window a {
+
+
+display:block;
+
+
+background:#418A0B;
+
+
+color:white;
+
+
+text-decoration:none;
+
+
+padding:12px;
+
+
+margin:10px 0;
+
+
+border:
+
+3px solid black;
+
+
+text-align:center;
+
+
+font-weight:bold;
+
+
+}
+
+
+
+.window a:hover {
+
+
+background:#418A0B;
+
+
+color:black;
+
+
+}
+
+
+
+
+
+
+
+
+/* ========================================== */
+/* APPLE AREA */
+/* ========================================== */
+
+
+.apple-area {
+
+
+background:
+
+linear-gradient(
+135deg,
+white,
+#8cff00
+);
+
+
+}
+
+
+
+
+
+/* ========================================== */
+/* TV */
+/* ========================================== */
+
+
+.tv-placeholder {
+
+
+height:250px;
+
+
+background:
+
+linear-gradient(
+135deg,
+#00ffff,
+white
+);
+
+
+border:
+
+10px solid black;
+
+
+display:flex;
+
+
+justify-content:center;
+
+
+align-items:center;
+
+
+font-size:35px;
+
+
+font-family:
+
+Impact;
+
+
+}
+
+
+
+
+
+
+
+
+/* ========================================== */
+/* FLOATING OBJECT LAYER */
+/* ========================================== */
+
+
+.floating {
+
+
+position:relative;
+
+
+height:300px;
+
+
+}
+
+
+
+
+
+/* ========================================== */
+/* BUTTON WALL */
+/* ========================================== */
+
+
+.button-wall {
+
+
+background:white;
+
+
+border:
+
+6px solid black;
+
+
+padding:25px;
+
+
+box-shadow:
+
+10px 10px 0 #418A0B;
+
+
+}
+
+
+
+.buttons {
+
+
+text-align:center;
+
+
+}
+
+
+
+.buttons button {
+
+
+margin:10px;
+
+
+}
+
+
+
+
+
+
+
+
+/* ========================================== */
+/* FOOTER */
+/* ========================================== */
+
+
+footer {
+
+
+margin-top:40px;
+
+
+background:white;
+
+
+border:
+
+6px solid black;
+
+
+padding:30px;
+
+
+text-align:center;
+
+
+font-size:20px;
+
+
+box-shadow:
+
+10px 10px 0 #418A0B;
+
+
+}/* ========================================== */
+/* FLOATING OBJECTS */
+/* ========================================== */
+
+
+.floating{
+
+position:relative;
+
+height:350px;
+
+}
+
+
+
+
+
+
+/* ==========================================
+   CASSETTE PLAYER
+========================================== */
+
+
+.cassette-object{
+
+position:absolute;
+
+right:120px;
+
+top:40px;
+
+z-index:10;
+
+text-align:center;
+
+}
+
+
+
+.cassette-object img{
+
+width:130px;
+
+height:auto;
+
+filter:
+drop-shadow(8px 12px 8px rgba(0,0,0,.45));
+
+
+cursor:pointer;
+
+
+transition:.3s;
+
+
+}
+
+
+
+
+.cassette-object img:hover{
+
+transform:
+
+translateY(-10px)
+rotate(-5deg)
+scale(1.05);
+
+}
+
+
+
+
+.cassette-object p{
+
+
+background:white;
+
+border:
+
+3px solid black;
+
+
+padding:8px;
+
+
+font-family:
+
+"Courier New";
+
+
+font-weight:bold;
+
+
+width:200px;
+
+
+margin:auto;
+
+
+}
+
+
+
+
+.cassette-object button{
+
+
+margin-top:10px;
+
+
+    }
+
+
+
+
+
+.cassette-object img:hover{
+
+
+transform:
+
+rotate(-8deg)
+scale(1.08);
+
+
+}
+
+
+
+
+
+
+.cassette-object button{
+
+
+display:block;
+
+margin:auto;
+
+
+}
+
+
+
+
+
+/* CD */
+
+
+.cd-object{
+
+position:absolute;
+
+right:10px;
+
+top:80px;
+
+width:220px;
+
+height:250px;
+
+z-index:3;
+
+cursor:pointer;
+
+text-align:center;
+
+}
+
+
+.cd-object img{
+
+
+width:150px;
+
+
+filter:
+
+drop-shadow(
+8px 12px 8px rgba(0,0,0,.35)
+);
+
+
+}
+
+
+
+
+
+.cd-object p{
+
+
+background:white;
+
+
+border:3px solid black;
+
+
+padding:5px;
+
+
+font-size:12px;
+
+
+}
+
+
+
+
+
+
+
+/* APPLE */
+
+
+.apple-sticker{
+
+
+position:absolute;
+
+
+right:100px;
+
+
+top:30px;
+
+
+font-size:80px;
+
+
+transform:rotate(15deg);
+
+
+}
+
+
+
+
+
+/* CHERRY */
+
+
+.cherry-sticker{
+
+
+position:absolute;
+
+
+left:80px;
+
+
+bottom:20px;
+
+
+font-size:70px;
+
+
+}/* ========================================== */
+/* TIGER PRINT */
+/* ========================================== */
+
+
+.tiger-box{
+
+
+height:180px;
+
+
+background-image:
+
+url("images/tiger.jpg");
+
+
+background-size:cover;
+
+
+background-position:center;
+
+
+border:
+
+8px solid white;
+
+
+outline:
+
+5px solid black;
+
+
+box-shadow:
+
+10px 10px 0 #e60026;
+
+
+display:flex;
+
+
+flex-direction:column;
+
+
+justify-content:center;
+
+
+align-items:center;
+
+
+color:white;
+
+
+text-shadow:
+
+3px 3px 5px black;
+
+
+margin-bottom:25px;
+
+
+}
+
+
+
+.tiger-box h2{
+
+
+font-family:Impact;
+
+
+font-size:40px;
+
+
+}.cassette-status{
+
+
+margin-top:10px;
+
+
+background:white;
+
+
+border:
+
+3px solid black;
+
+
+padding:8px;
+
+
+font-family:"Courier New";
+
+
+}/* ========================================== */
+/* MAGNETIC FIELDS CD */
+/* ========================================== */
+
+
+
+
+.cd-case{
+
+width:110px;
+
+filter:
+drop-shadow(
+8px 12px 10px rgba(0,0,0,.35)
+);
+
+transition:.5s;
+
+}
+
+
+
+
+.cd-case:hover{
+
+
+transform:
+
+translateY(-10px)
+rotate(3deg)
+scale(1.05);
+
+
+}
+
+
+
+
+.cd-status{
+
+background:white;
+
+border:
+
+3px solid black;
+
+padding:8px;
+
+margin-top:15px;
+
+font-family:"Courier New";
+
+font-size:12px;
+
+}
+
+
+.cd-open{
+
+animation:
+
+floatAway 1.5s forwards;
+
+}
+
+
+
+@keyframes floatAway{
+
+
+0%{
+
+transform:
+translateY(0)
+scale(1);
+
+opacity:1;
+
+}
+
+
+50%{
+
+transform:
+translateY(-50px)
+scale(1.15);
+
+opacity:1;
+
+}
+
+
+100%{
+
+transform:
+translateY(-120px)
+scale(.7);
+
+opacity:0;
+
+}
+        }
+    
+#dance-box{
+
+display:none;
+
+position:absolute;
+
+left:560px;
+
+top:10px;
+
+width:230px;
+
+z-index:999;
+
+text-align:center;
+
+}
+
+#danceGif{
+
+width:170px;
+
+height:auto;
+
+cursor:pointer;
+
+image-rendering:auto;
+
+}
+
+/* ========================================== */
+/* MINI MUSIC PLAYER */
+/* ========================================== */
+
+
+.player-window{
+
+
+background:white;
+
+
+border:
+
+5px solid black;
+
+
+padding:10px;
+
+
+width:250px;
+
+
+box-shadow:
+
+8px 8px 0 #418A0B;
+
+
+text-align:center;
+
+
+}
+
+
+
+.player-title{
+
+
+background:#418A0B;
+
+
+color:white;
+
+
+border:
+
+3px solid black;
+
+
+padding:5px;
+
+
+font-family:"Courier New";
+
+
+}
+
+
+
+.song-title{
+
+
+font-family:"Courier New";
+
+
+font-weight:bold;
+
+
+margin-top:10px;
+
+
+}
+
+
+
+
+.equalizer{
+
+
+height:40px;
+
+
+display:flex;
+
+
+justify-content:center;
+
+
+align-items:end;
+
+
+gap:5px;
+
+
+}
+
+
+
+.equalizer span{
+
+
+display:block;
+
+
+width:8px;
+
+
+height:20px;
+
+
+background:#418A0B;
+
+
+animation:
+
+equalize .5s infinite alternate;
+
+
+}
+
+
+
+.equalizer span:nth-child(2){
+
+animation-delay:.1s;
+
+height:30px;
+
+}
+
+
+.equalizer span:nth-child(3){
+
+animation-delay:.2s;
+
+}
+
+
+.equalizer span:nth-child(4){
+
+animation-delay:.3s;
+
+height:35px;
+
+}
+
+
+.equalizer span:nth-child(5){
+
+animation-delay:.4s;
+
+}
+
+
+.equalizer span:nth-child(6){
+
+animation-delay:.5s;
+
+height:25px;
+
+}
+
+
+
+@keyframes equalize{
+
+
+from{
+
+height:10px;
+
+}
+
+
+to{
+
+height:40px;
+
+/* ========================================== */
+/* MUSIC EQUALIZER */
+/* ========================================== */
+
+
+.equalizer{
+
+height:40px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:flex-end;
+
+gap:5px;
+
+}
+
+
+
+.equalizer span{
+
+width:8px;
+
+height:20px;
+
+background:#418A0B;
+
+animation:
+
+bounce .5s infinite alternate;
+
+}
+
+
+
+.equalizer span:nth-child(2){
+
+animation-delay:.2s;
+
+}
+
+
+
+.equalizer span:nth-child(3){
+
+animation-delay:.4s;
+
+}
+
+
+
+.equalizer span:nth-child(4){
+
+animation-delay:.1s;
+
+}
+
+
+
+@keyframes bounce{
+
+
+from{
+
+height:10px;
+
+}
+
+
+to{
+
+height:40px;
+
+}
+}
+/* ========================================== */
+/* CASSETTE DROP ANIMATION */
+/* ========================================== */
+
+
+.tiny-cassette{
+
+
+width:70px;
+
+
+cursor:pointer;
+
+
+position:absolute;
+
+
+top:100px;
+
+
+left:85px;
+
+
+z-index:10;
+
+
+transition:1s;
+
+
+}
+
+
+
+.cassette-drop{
+
+
+transform:
+
+translateY(120px);
+
+
+opacity:0;
+
+
+}
+
+
+
+.cassette-player{
+
+
+width:230px;
+
+
+margin-top:40px;
+
+
+}
+
+
+
+.cassette-status{
+
+
+background:white;
+
+
+border:3px solid black;
+
+
+padding:6px;
+
+
+font-family:"Courier New";
+
+
+margin-top:10px;
+
+
+}
+    .cassette-dancers{
+
+position:absolute;
+
+top:145px;
+
+left:0;
+
+width:100%;
+
+pointer-events:none;
+
+}
+
+}
+
+
+
+#leftDancer{
+
+position:absolute;
+
+left:-115px;
+
+width:95px;
+
+display:none;
+
+}
+
+#rightDancer{
+
+position:absolute;
+
+right:-115px;
+
+width:95px;
+
+display:none;
+
+}
